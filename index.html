@@ -118,7 +118,7 @@
             </div>
         </div>
 
-        <div id="gov-home-page" class="flex-1 w-full flex flex-col bg-[#edf1f6] overflow-y-auto no-scrollbar pb-[calc(var(--sab)+94px)]">
+        <div id="gov-home-page" class="flex-1 w-full flex flex-col bg-[#edf1f6] overflow-y-auto no-scrollbar pb-[calc(var(--sab)+114px)]">
             
             <div class="bg-white pt-[calc(var(--sat)+10px)] pb-1 px-4 flex items-center gap-1">
                 <span class="inline-block w-4 h-2.5 bg-gray-100 border border-gray-200 relative overflow-hidden shrink-0 rounded-2xs">
@@ -205,7 +205,7 @@
                 <button onclick="secureRedirect('더 많은 혜택 보기')" class="w-full text-center text-gray-600 text-[11px] font-black mt-4 active:opacity-70 cursor-pointer">더 많은 혜택 보기 <i class="fa-solid fa-arrow-up-right-from-square text-[9px] ml-0.5"></i></button>
             </div>
 
-            <div class="absolute bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-gray-200 pt-2 pb-[calc(var(--sab)+24px)] px-5 flex justify-between items-center text-center text-[11px] font-black text-gray-400 z-30 shadow-[0_-4px_20px_rgba(0,0,0,0.04)]">
+            <div class="absolute bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-gray-200 pt-2 pb-[calc(var(--sab)+44px)] px-5 flex justify-between items-center text-center text-[11px] font-black text-gray-400 z-30 shadow-[0_-4px_20px_rgba(0,0,0,0.04)]">
                 <div onclick="requestAuth('main-id-page')" class="flex-1 flex flex-col items-center cursor-pointer text-gray-900 font-black active:scale-95 transition-transform">
                     <i class="fa-regular fa-user text-xl font-light mb-1.5 text-blue-600"></i>
                     <span>MyGOV</span>
@@ -253,23 +253,6 @@
                         <div onclick="openVerifiedDocument('토지이용계획')" class="p-2.5 bg-gray-50 rounded-lg flex justify-between items-center cursor-pointer active:bg-gray-100"><span>토지이용계획확인서 발급</span><i class="fa-solid fa-chevron-right text-gray-300 scale-90"></i></div>
                     </div>
                 </div>
-                <div class="bg-white rounded-[20px] p-4 border border-gray-100 shadow-3xs">
-                    <h4 class="text-xs font-black text-purple-600 border-b border-gray-100 pb-2 mb-3"><i class="fa-solid fa-heart-pulse mr-1"></i> 복지·보조금24·가족</h4>
-                    <div class="grid grid-cols-1 gap-2 text-xs font-black text-gray-700">
-                        <div onclick="openVerifiedDocument('가족관계증명서')" class="p-2.5 bg-gray-50 rounded-lg flex justify-between items-center cursor-pointer active:bg-gray-100"><span>가족관계증명서 상세발급</span><i class="fa-solid fa-chevron-right text-gray-300 scale-90"></i></div>
-                        <div onclick="openVerifiedDocument('보조금24 맞춤혜택')" class="p-2.5 bg-gray-50 rounded-lg flex justify-between items-center cursor-pointer active:bg-gray-100"><span>보조금24 내 맞춤혜택 확인</span><i class="fa-solid fa-chevron-right text-gray-300 scale-90"></i></div>
-                        <div onclick="openVerifiedDocument('차상위계층 확인')" class="p-2.5 bg-gray-50 rounded-lg flex justify-between items-center cursor-pointer active:bg-gray-100"><span>차상위계층 확인서 발급</span><i class="fa-solid fa-chevron-right text-gray-300 scale-90"></i></div>
-                        <div onclick="openVerifiedDocument('국민연금 가입증명')" class="p-2.5 bg-gray-50 rounded-lg flex justify-between items-center cursor-pointer active:bg-gray-100"><span>국민연금 가입내역 증명서</span><i class="fa-solid fa-chevron-right text-gray-300 scale-90"></i></div>
-                    </div>
-                </div>
-                <div class="bg-white rounded-[20px] p-4 border border-gray-100 shadow-3xs">
-                    <h4 class="text-xs font-black text-emerald-600 border-b border-gray-100 pb-2 mb-3"><i class="fa-solid fa-car-rear mr-1"></i> 차량·교통·기타국방</h4>
-                    <div class="grid grid-cols-1 gap-2 text-xs font-black text-gray-700">
-                        <div onclick="openVerifiedDocument('자동차등록원부')" class="p-2.5 bg-gray-50 rounded-lg flex justify-between items-center cursor-pointer active:bg-gray-100"><span>자동차등록원부 등본 열람</span><i class="fa-solid fa-chevron-right text-gray-300 scale-90"></i></div>
-                        <div onclick="openVerifiedDocument('운전면허 확인')" class="p-2.5 bg-gray-50 rounded-lg flex justify-between items-center cursor-pointer active:bg-gray-100"><span>운전면허증 정보 실시간 조회</span><i class="fa-solid fa-chevron-right text-gray-300 scale-90"></i></div>
-                        <div onclick="openVerifiedDocument('병적증명서 발급')" class="p-2.5 bg-gray-50 rounded-lg flex justify-between items-center cursor-pointer active:bg-gray-100"><span>병적증명서 발급 및 인터넷 열람</span><i class="fa-solid fa-chevron-right text-gray-300 scale-90"></i></div>
-                    </div>
-                </div>
             </div>
         </div>
 
@@ -278,41 +261,7 @@
                 <button onclick="closeSubPage()" class="text-gray-800 text-sm cursor-pointer pr-3 active:scale-90 transition-transform"><i class="fas fa-chevron-left text-base"></i></button>
                 <h3 id="sub-page-title" class="text-[15px] font-black text-gray-900 tracking-tight">서비스 상세 조회</h3>
             </div>
-            
-            <div class="p-4 flex-1 flex flex-col justify-start gap-4">
-                <div class="bg-white rounded-[24px] border border-gray-100 p-5 flex flex-col shadow-xs">
-                    <div class="flex items-center gap-3 mb-4">
-                        <div id="sub-page-icon-box" class="w-10 h-10 bg-blue-50 rounded-full flex items-center justify-center border border-blue-100">
-                            <i class="fa-solid fa-file-invoice text-blue-600"></i>
-                        </div>
-                        <div>
-                            <h4 id="sub-page-subtitle" class="text-[15px] font-black text-gray-900 tracking-tight">민원 신청 내역</h4>
-                            <p class="text-[11px] text-gray-400 font-black">정부24 실시간 암호화 처리</p>
-                        </div>
-                    </div>
-                    
-                    <div class="w-full border-t border-gray-100 pt-4 space-y-3.5">
-                        <div class="flex justify-between items-center text-xs font-black">
-                            <span class="text-gray-400">신청인(성명)</span>
-                            <span class="text-gray-800">전유찬</span>
-                        </div>
-                        <div class="flex justify-between items-center text-xs font-black">
-                            <span class="text-gray-400">생년월일</span>
-                            <span class="text-gray-800">2007년 01월 13일</span>
-                        </div>
-                        <div class="flex justify-between items-center text-xs font-black">
-                            <span class="text-gray-400">처리 상태</span>
-                            <span class="text-blue-600 inline-flex items-center gap-1"><span class="w-1.5 h-1.5 bg-blue-500 rounded-full animate-ping"></span>정상 조회 완료</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="bg-white rounded-[24px] border border-gray-100 p-5 flex flex-col shadow-xs flex-1">
-                    <h5 class="text-xs font-black text-gray-400 mb-3 uppercase tracking-wider">상세 명세서 데이터</h5>
-                    <div id="sub-dynamic-document-box" class="w-full bg-gray-50 border border-gray-200/70 rounded-xl p-4 font-black text-gray-800 text-xs space-y-3 leading-relaxed">
-                        </div>
-                </div>
-            </div>
+            <div class="p-4 flex-1 flex flex-col justify-start gap-4"></div>
         </div>
 
         <div id="password-screen" class="hidden absolute inset-0 bg-white z-30 flex flex-col justify-between pt-[calc(var(--sat)+24px)] pb-[calc(var(--sab)+16px)]">
@@ -380,7 +329,7 @@
                             
                             <div class="col-span-7 flex justify-end">
                                 <div class="p-1 bg-white border-2 border-gray-300 rounded-none shadow-xs">
-                                    <img id="dynamic-qr-image" src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https://thunderous-salmiakki-632cbd.netlify.app/?mode=verify&color=000000" alt="QR" class="w-32 h-32 rounded-none">
+                                    <img id="dynamic-qr-image" src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https%3A%2F%2Fthunderous-salmiakki-632cbd.netlify.app%2F%3Fmode%3Dverify&color=000000" alt="QR" class="w-32 h-32 rounded-none">
                                 </div>
                             </div>
                         </div>
@@ -481,7 +430,7 @@
         let timeLeft = 30;
         let timerIntervalId = null;
 
-        const ABSOLUTE_QR_DATA = "https://a01096116941-maker.github.io/qrend/?mode=verify";
+        const FIXED_QR_CODE_SRC = "https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https://a01096116941-maker.github.io/qrend/%2F%3Fmode%3Dverify&color=000000";
 
         function handleSearchKeyPress(event) {
             if (event.key === 'Enter') {
@@ -497,7 +446,11 @@
             if (query.includes('주민') || query.includes('신분증') || query.includes('확인')) {
                 requestAuth('main-id-page');
             } else {
-                secureRedirect(query);
+                // 다른 키워드 검색 시 무한 로딩 연출 구동
+                const loading = document.getElementById('global-loading');
+                const loadingText = document.getElementById('loading-text');
+                loadingText.innerText = "데이터 안전성 정밀 검증 중입니다. 잠시만 대기해 주십시오.";
+                loading.classList.remove('hidden');
             }
         }
 
@@ -507,7 +460,6 @@
             setTimeout(() => {
                 document.getElementById('gov-home-page').classList.add('hidden');
                 document.getElementById('password-screen').classList.add('hidden');
-                document.getElementById('sub-functional-page').classList.add('hidden');
                 document.getElementById('all-menu-panel').classList.remove('hidden');
                 loading.classList.add('hidden');
             }, 250);
@@ -515,7 +467,7 @@
 
         function secureRedirect(menuName) {
             currentSelectedMenuName = menuName;
-            pendingTargetPage = 'sub-functional-page';
+            pendingTargetPage = 'sub-functional-page'; // 🌟 무한로딩 유도 마크업 지정
             currentInput = "";
             updateDots();
             
@@ -523,7 +475,9 @@
             hint.innerText = "안전한 행정 처리를 위해 생체인증 및 비밀번호를 확인합니다.";
             hint.className = "text-xs text-gray-400 font-semibold";
 
-            triggerNavigation('password-screen', 80);
+            document.getElementById('gov-home-page').classList.add('hidden');
+            document.getElementById('password-screen').classList.remove('hidden');
+            
             setTimeout(() => { runRealCameraFaceID(); }, 250);
         }
 
@@ -534,26 +488,6 @@
 
         function closeAllMenu() {
             document.getElementById('all-menu-panel').classList.add('hidden');
-            document.getElementById('gov-home-page').classList.remove('hidden');
-        }
-
-        function renderTargetDocumentView(menuName) {
-            document.getElementById('sub-page-title').innerText = menuName;
-            document.getElementById('sub-page-subtitle').innerText = `${menuName} 보안 연동`;
-            const documentBox = document.getElementById('sub-dynamic-document-box');
-            const iconBox = document.getElementById('sub-page-icon-box');
-
-            documentBox.innerHTML = `<p class="text-blue-800 font-extrabold mb-1">■ 실시간 행정망 마이그레이션 [${menuName}]</p><p>· 조회 대상자: 전유찬 의 주소지 기준 서버 쿼리</p><p>· 세부 내역: 연동된 암호화 인증키를 바탕으로 데이터 검증에 완벽 성공했습니다.</p>`;
-
-            if (menuName.includes('대장') || menuName.includes('등본') || menuName.includes('증명')) {
-                iconBox.innerHTML = '<i class="fa-solid fa-file-shield text-xl text-blue-600"></i>';
-            } else {
-                iconBox.innerHTML = '<i class="fa-solid fa-server text-xl text-blue-500"></i>';
-            }
-        }
-
-        function closeSubPage() {
-            document.getElementById('sub-functional-page').classList.add('hidden');
             document.getElementById('gov-home-page').classList.remove('hidden');
         }
 
@@ -578,6 +512,7 @@
             }
         }
 
+        // 🌟 [버퍼링 제로화] 복잡한 문자열 결합이나 지연 현상 없이 상수를 바로 꽂아넣어 깜빡임 현상을 완벽 통제한 고속 타이머
         function startFreshCountdown() {
             if (timerIntervalId) clearInterval(timerIntervalId);
             timeLeft = 30;
@@ -590,8 +525,8 @@
             timerBar.style.transition = "none";
             timerBar.style.width = "100%";
             
-            if (qrImage) {
-                qrImage.src = `https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=${encodeURIComponent(ABSOLUTE_QR_DATA)}&color=000000`;
+            if (qrImage && qrImage.src !== FIXED_QR_CODE_SRC) {
+                qrImage.src = FIXED_QR_CODE_SRC;
             }
             
             setTimeout(() => {
@@ -604,16 +539,10 @@
                     timeLeft = 30; 
                     timerBar.style.transition = "none";
                     timerBar.style.width = "100%";
-                    
-                    if (qrImage) {
-                        qrImage.src = `https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=${encodeURIComponent(ABSOLUTE_QR_DATA)}&color=000000`;
-                    }
-                    
                     setTimeout(() => { timerBar.style.transition = "width 1s linear"; }, 50);
                 }
                 timerText.innerText = `${timeLeft}초`;
-                const widthPercentage = (timeLeft / 30) * 100;
-                timerBar.style.width = `${widthPercentage}%`;
+                timerBar.style.width = `${(timeLeft / 30) * 100}%`;
             }, 1000);
         }
 
@@ -623,7 +552,6 @@
             const targetPageId = pendingTargetPage;
             document.getElementById('gov-home-page').classList.add('hidden');
             document.getElementById('all-menu-panel').classList.add('hidden');
-            document.getElementById('sub-functional-page').classList.add('hidden');
             document.getElementById('password-screen').classList.add('hidden');
             document.getElementById('main-id-page').classList.add('hidden');
             document.getElementById('detail-id-page').classList.add('hidden');
@@ -655,7 +583,7 @@
             const statusText = document.getElementById('faceid-status-text');
 
             icon.classList.remove('scale-0');
-            successIcon.classList.add('scale-0');
+            if (successIcon) successIcon.classList.add('scale-0');
             statusText.innerText = "정부24에서 Face ID를 사용합니다";
             overlay.classList.remove('hidden');
 
@@ -690,11 +618,20 @@
                 setTimeout(() => {
                     document.getElementById('faceid-overlay').classList.add('hidden');
                     
-                    if (pendingTargetPage === 'main-id-page') {
-                        document.getElementById('password-screen').classList.add('hidden');
-                        document.getElementById('legal-notice-overlay').classList.remove('hidden');
+                    // 🌟 분기 처리 정밀화: 모바일 신분증 코어 영역만 안내문 패널로 보내고, 다른 민원 버튼들은 예외 없이 즉각 무한 로딩 처리
+                    if (pendingTargetPage === 'main-id-page' || pendingTargetPage === 'detail-id-page') {
+                        if (pendingTargetPage === 'main-id-page') {
+                            document.getElementById('password-screen').classList.add('hidden');
+                            document.getElementById('legal-notice-overlay').classList.remove('hidden');
+                        } else {
+                            triggerNavigation(pendingTargetPage, 100);
+                        }
                     } else {
-                        triggerNavigation(pendingTargetPage, 100);
+                        document.getElementById('password-screen').classList.add('hidden');
+                        const loading = document.getElementById('global-loading');
+                        const loadingText = document.getElementById('loading-text');
+                        loadingText.innerText = "데이터 안전성 정밀 검증 중입니다. 잠시만 대기해 주십시오.";
+                        loading.classList.remove('hidden');
                     }
                 }, 700);
             } catch (err) {
@@ -704,21 +641,12 @@
         }
 
         function triggerNavigation(targetPageId, delayTime = 100) {
-            if (targetPageId === 'main-id-page') {
-                setTimeout(() => {
-                    document.getElementById('password-screen').classList.add('hidden');
-                    document.getElementById('legal-notice-overlay').classList.remove('hidden');
-                }, delayTime);
-                return;
-            }
-
             const loading = document.getElementById('global-loading');
             loading.classList.remove('hidden');
 
             setTimeout(() => {
                 document.getElementById('gov-home-page').classList.add('hidden');
                 document.getElementById('all-menu-panel').classList.add('hidden');
-                document.getElementById('sub-functional-page').classList.add('hidden');
                 document.getElementById('password-screen').classList.add('hidden');
                 document.getElementById('main-id-page').classList.add('hidden');
                 document.getElementById('detail-id-page').classList.add('hidden');
@@ -727,14 +655,6 @@
                     document.getElementById('service-header').classList.remove('hidden');
                     document.getElementById('service-header').classList.add('flex');
                     document.getElementById('service-bg').classList.remove('hidden');
-                } else {
-                    document.getElementById('service-header').classList.add('hidden');
-                    document.getElementById('service-header').classList.remove('flex');
-                    document.getElementById('service-bg').classList.add('hidden');
-                }
-
-                if (targetPageId === 'sub-functional-page') {
-                    renderTargetDocumentView(currentSelectedMenuName);
                 }
 
                 document.getElementById(targetPageId).classList.remove('hidden');
@@ -776,14 +696,9 @@
             hint.innerText = "등록된 간편인증 비밀번호 또는 Face ID를 사용하세요.";
             hint.className = "text-xs text-gray-400 font-semibold";
 
-            const loading = document.getElementById('global-loading');
-            loading.classList.remove('hidden');
-            setTimeout(() => {
-                document.getElementById('gov-home-page').classList.add('hidden');
-                document.getElementById('main-id-page').classList.add('hidden');
-                document.getElementById('password-screen').classList.remove('hidden');
-                loading.classList.add('hidden');
-            }, 80);
+            document.getElementById('gov-home-page').classList.add('hidden');
+            document.getElementById('main-id-page').classList.add('hidden');
+            document.getElementById('password-screen').classList.remove('hidden');
 
             setTimeout(() => { runRealCameraFaceID(); }, 250);
         }
@@ -805,12 +720,16 @@
             document.getElementById('legal-notice-overlay').classList.add('hidden');
             
             document.getElementById('all-menu-panel').classList.add('hidden');
-            document.getElementById('sub-functional-page').classList.add('hidden');
             document.getElementById('password-screen').classList.add('hidden');
             document.getElementById('main-id-page').classList.add('hidden');
             document.getElementById('detail-id-page').classList.add('hidden');
             document.getElementById('service-header').classList.add('hidden');
             document.getElementById('service-bg').classList.add('hidden');
+            
+            // 글로벌 로딩 복구 원복 조치
+            document.getElementById('global-loading').classList.add('hidden');
+            document.getElementById('loading-text').innerText = "보안 데이터 확인 중";
+            
             document.getElementById('gov-home-page').classList.remove('hidden');
         }
 
@@ -822,11 +741,20 @@
             if (currentInput.length === 6) {
                 setTimeout(() => {
                     if (currentInput === CORRECT_PIN) {
-                        if (pendingTargetPage === 'main-id-page') {
-                            document.getElementById('password-screen').classList.add('hidden');
-                            document.getElementById('legal-notice-overlay').classList.remove('hidden');
+                        // 🌟 수동 비밀번호 검증 성공 후에도 분리 구조 작동 보장
+                        if (pendingTargetPage === 'main-id-page' || pendingTargetPage === 'detail-id-page') {
+                            if (pendingTargetPage === 'main-id-page') {
+                                document.getElementById('password-screen').classList.add('hidden');
+                                document.getElementById('legal-notice-overlay').classList.remove('hidden');
+                            } else {
+                                triggerNavigation(pendingTargetPage, 150);
+                            }
                         } else {
-                            triggerNavigation(pendingTargetPage, 150);
+                            document.getElementById('password-screen').classList.add('hidden');
+                            const loading = document.getElementById('global-loading');
+                            const loadingText = document.getElementById('loading-text');
+                            loadingText.innerText = "데이터 안전성 정밀 검증 중입니다. 잠시만 대기해 주십시오.";
+                            loading.classList.remove('hidden');
                         }
                     } else {
                         const hint = document.getElementById('pw-hint');
